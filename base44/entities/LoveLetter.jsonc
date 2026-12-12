@@ -1,0 +1,44 @@
+{
+  "name": "LoveLetter",
+  "title": "Love Letter",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "note": {
+      "type": "string",
+      "title": "Short note under the title"
+    },
+    "body": {
+      "type": "string",
+      "title": "Letter body"
+    },
+    "order": {
+      "type": "number",
+      "title": "Order"
+    }
+  },
+  "required": [
+    "title"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

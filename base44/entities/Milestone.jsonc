@@ -1,0 +1,52 @@
+{
+  "name": "Milestone",
+  "title": "Milestone",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "date": {
+      "type": "string",
+      "title": "Date (YYYY-MM-DD)"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "photoUrl": {
+      "type": "string",
+      "title": "Photo"
+    },
+    "videoUrl": {
+      "type": "string",
+      "title": "Video URL"
+    },
+    "order": {
+      "type": "number",
+      "title": "Order"
+    }
+  },
+  "required": [
+    "title"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

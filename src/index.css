@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 35 58% 94%;
+    --foreground: 339 31% 25%;
+    --card: 30 60% 98%;
+    --card-foreground: 339 31% 25%;
+    --popover: 30 60% 98%;
+    --popover-foreground: 339 31% 25%;
+    --primary: 339 31% 25%;
+    --primary-foreground: 35 58% 96%;
+    --secondary: 11 57% 88%;
+    --secondary-foreground: 339 31% 25%;
+    --muted: 25 35% 90%;
+    --muted-foreground: 339 16% 44%;
+    --accent: 39 63% 72%;
+    --accent-foreground: 339 31% 22%;
+    --destructive: 0 62% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 11 32% 86%;
+    --input: 11 32% 86%;
+    --ring: 39 63% 72%;
+    --radius: 0.75rem;
+
+    --font-heading: "Cormorant Garamond", ui-serif, Georgia, serif;
+    --font-body: "Jost", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
+    --font-hand: "Caveat", "Segoe Script", cursive;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --blush: 11 57% 88%;
+    --cream: 35 58% 94%;
+    --burgundy: 339 31% 25%;
+    --gold: 39 63% 72%;
+    --softrose: 351 49% 83%;
+    --warmwhite: 30 100% 99%;
+    --ink: 339 33% 14%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    overflow-x: hidden;
+    font-size: 17px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+    font-weight: 300;
+  }
+
+  ::selection {
+    background: hsl(var(--gold) / 0.4);
+    color: hsl(var(--burgundy));
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--gold));
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .font-hand {
+    font-family: var(--font-hand);
+  }
+
+  .tracking-widest-xl {
+    letter-spacing: 0.42em;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .paper {
+    background-image: radial-gradient(hsl(var(--burgundy) / 0.045) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+
+  .glow-gold {
+    box-shadow: 0 0 70px -12px hsl(var(--gold) / 0.75);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .film {
+    filter: saturate(0.92) contrast(1.03) sepia(0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

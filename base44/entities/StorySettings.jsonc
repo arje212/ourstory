@@ -1,0 +1,114 @@
+{
+  "name": "StorySettings",
+  "title": "Story Settings",
+  "type": "object",
+  "properties": {
+    "myName": {
+      "type": "string",
+      "title": "My name"
+    },
+    "herName": {
+      "type": "string",
+      "title": "Her name"
+    },
+    "myNickname": {
+      "type": "string",
+      "title": "My nickname"
+    },
+    "herNickname": {
+      "type": "string",
+      "title": "Her nickname"
+    },
+    "startDate": {
+      "type": "string",
+      "title": "Relationship start date (YYYY-MM-DD)"
+    },
+    "reunionDate": {
+      "type": "string",
+      "title": "Next reunion date (YYYY-MM-DD)"
+    },
+    "reunionLabel": {
+      "type": "string",
+      "title": "Reunion label"
+    },
+    "couplePhotoUrl": {
+      "type": "string",
+      "title": "Couple photo"
+    },
+    "musicTitle": {
+      "type": "string",
+      "title": "Song title"
+    },
+    "musicUrl": {
+      "type": "string",
+      "title": "Song file"
+    },
+    "videoMessageUrl": {
+      "type": "string",
+      "title": "Video message URL"
+    },
+    "greeting": {
+      "type": "string",
+      "title": "Opening greeting"
+    },
+    "openingLetter": {
+      "type": "string",
+      "title": "Opening letter"
+    },
+    "openingSignoff": {
+      "type": "string",
+      "title": "Opening sign-off"
+    },
+    "heroHeadline": {
+      "type": "string",
+      "title": "Hero headline"
+    },
+    "heroSubline": {
+      "type": "string",
+      "title": "Hero subline"
+    },
+    "tagalogLine": {
+      "type": "string",
+      "title": "Tagalog line"
+    },
+    "distanceQuote": {
+      "type": "string",
+      "title": "Distance quote"
+    },
+    "closingLine": {
+      "type": "string",
+      "title": "Closing line"
+    },
+    "finaleMessage": {
+      "type": "string",
+      "title": "Finale message"
+    },
+    "finalLine": {
+      "type": "string",
+      "title": "Final line"
+    },
+    "surpriseMessage": {
+      "type": "string",
+      "title": "Surprise message"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

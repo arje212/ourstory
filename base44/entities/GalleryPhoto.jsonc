@@ -1,0 +1,46 @@
+{
+  "name": "GalleryPhoto",
+  "title": "Gallery Photo",
+  "type": "object",
+  "properties": {
+    "caption": {
+      "type": "string",
+      "title": "Caption"
+    },
+    "date": {
+      "type": "string",
+      "title": "Date (YYYY-MM-DD)"
+    },
+    "photoUrl": {
+      "type": "string",
+      "title": "Photo"
+    },
+    "videoUrl": {
+      "type": "string",
+      "title": "Video URL"
+    },
+    "order": {
+      "type": "number",
+      "title": "Order"
+    }
+  },
+  "required": [],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
